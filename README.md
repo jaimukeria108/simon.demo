@@ -1,3 +1,3 @@
 # simon.demo
 #This my First day Repository.
-author - Jai Mukeria 
+author - Jai (simon.demo) 
